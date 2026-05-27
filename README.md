@@ -10,8 +10,8 @@ Unlike basic interview chatbots, Intervu.AI focuses on **evaluation, feedback, a
 
 This project is being collaboratively developed by:
 
-- **Uddandam Tanvi**
 - **Siddhi Shetkar**
+- **Uddandam Tanvi**
 
 ---
 
